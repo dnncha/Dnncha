@@ -1,4 +1,4 @@
-# Donncha O'Toole
+# Donncha
 
 I build scientific software and publish paper audits at [Bunsen](https://bunsen.science/), based in Ireland.
 
