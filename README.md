@@ -1,8 +1,14 @@
 # Donncha
 
-I build scientific software and publish paper audits at [Bunsen](https://bunsen.science/), based in Ireland.
+I build [PubBug](https://pubbug.org/), an open-source workbench for auditing scientific papers, based in Ireland.
 
-[Bunsen](https://bunsen.science/) · [Bunsen Audits](https://bunsen.science/audits/) · [X / @dnncha](https://x.com/dnncha)
+[PubBug](https://pubbug.org/) · [Bunsen](https://bunsen.science/) · [X / @dnncha](https://x.com/dnncha)
+
+## PubBug
+
+[PubBug](https://pubbug.org/) ([source](https://github.com/dnncha/pubbug)) is an open-source workbench for post-publication peer review with executable proofs. Check reported numbers in a paper, replay the open proof dataset offline, challenge findings or run audits with Codex, Claude Code, Google Antigravity and MCP clients.
+
+[Audit a paper](https://pubbug.org/) · [Open questions](https://pubbug.org/checks) · [Connect an agent](https://pubbug.org/agents) · [Chrome extension](https://pubbug.org/extension)
 
 ## Paper and software audits
 
