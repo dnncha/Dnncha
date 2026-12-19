@@ -4,6 +4,8 @@ I build [PubBug](https://pubbug.org/), an open-source workbench for auditing sci
 
 [PubBug](https://pubbug.org/) · [Bunsen](https://bunsen.science/) · [X / @dnncha](https://x.com/dnncha)
 
+I work on PubBug and Bunsen in a personal capacity. My views are my own. I don’t speak for my employer.
+
 ## PubBug
 
 [PubBug](https://pubbug.org/) ([source](https://github.com/dnncha/pubbug)) is an open-source workbench for post-publication peer review with executable proofs. Check reported numbers in a paper, replay the open proof dataset offline, challenge findings or run audits with Codex, Claude Code, Google Antigravity and MCP clients.
