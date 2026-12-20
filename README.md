@@ -1,6 +1,6 @@
 # Donncha
 
-I build [PubBug](https://pubbug.org/), an open-source workbench for auditing scientific papers, based in Ireland.
+I build [PubBug](https://pubbug.org/), an open-source workbench for auditing scientific papers.
 
 [PubBug](https://pubbug.org/) · [Bunsen](https://bunsen.science/) · [X / @dnncha](https://x.com/dnncha)
 
