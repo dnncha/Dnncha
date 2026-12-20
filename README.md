@@ -4,7 +4,7 @@ I build [PubBug](https://pubbug.org/), an open-source workbench for auditing sci
 
 [PubBug](https://pubbug.org/) · [Bunsen](https://bunsen.science/) · [X / @dnncha](https://x.com/dnncha)
 
-I work on PubBug and Bunsen in a personal capacity. My views are my own. I don’t speak for my employer.
+I work on PubBug and Bunsen in a personal capacity.
 
 ## PubBug
 
