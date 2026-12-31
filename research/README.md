@@ -57,4 +57,4 @@ Open an issue here with counter-evidence, a reproduction problem or a source cor
 
 The earlier hard-coded-alpha/coordinate-units suspicion in SABench was dropped after checking the library's default normalization. It is not a finding. The F1 part of the initial suggested specificity fix retained the zero-class error; issue #3 and the follow-up in issue #2 correct that suggestion.
 
-The [Cheerful Duck Research library](https://cheerfulduck.com/research) is live. Its [benchmark reports](https://cheerfulduck.com/research/audits), [study-impact discussion](https://cheerfulduck.com/research/study-impact) and [correction record](https://cheerfulduck.com/research/corrections) link to this evidence. The routes were checked again on 8 September 2026; the earlier 7 September 404 observation no longer describes the current site.
+The verified technical reports, scripts and result snapshots remain hosted in this repository. The former `cheerfulduck.com/research` site (referenced in the 8 September 2026 snapshot) no longer resolves as of December 2026.

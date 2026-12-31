@@ -1,6 +1,6 @@
 # scPerturBench: released-result inventory
 
-The [Cheerful Duck report](https://cheerfulduck.com/research/audits/scperturbench-training-direction) describes the reversed training direction in the cellular-context baseReg and baseMLP implementations. This companion inventory checks whether those implementations and the released baseline result rows occur at the same source commit.
+The companion Cheerful Duck report (formerly at `cheerfulduck.com`, which no longer resolves) described the reversed training direction in the cellular-context baseReg and baseMLP implementations. This companion inventory checks whether those implementations and the released baseline result rows occur at the same source commit.
 
 At commit `6e24e7a9827e55d4567d2139427be9af0d1e7a6c`, four source files and the repository's provenance statements are checked against pinned Git blob hashes. Four released result tables contain **1,736 baseline rows across 12 datasets**: 868 baseReg rows and 868 baseMLP rows.
 
