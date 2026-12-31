@@ -78,4 +78,4 @@ python research/scmultibench-paa-categories/verify_additional_paths.py
 
 The [primary verified result](verified-result.json) and [GPSA/SPIRAL verified result](verified-additional-result.json) remain in this repository after CI artifacts expire. The additional result was retrieved from the passing final-PR run [34141412518](https://github.com/dnncha/Dnncha/actions/runs/34141412518) on 8 September 2026. All five downloaded source snapshots matched the Git blob hashes listed above; the additional result records the stated 1/0 to 0/1 reversal and corrected 1/0 scores. This check verifies the saved execution evidence; it is not a new alignment-solver or publication-data run.
 
-[Read the Cheerful Duck report](https://cheerfulduck.com/research/audits/scmultibench-paa-categories) · [Publication-impact limits](https://cheerfulduck.com/research/study-impact)
+The former `cheerfulduck.com` web links for this report have been removed because that domain no longer resolves. All reproducible evidence stays in this directory and the [research index](../README.md).
